@@ -77,71 +77,71 @@ All-in-One helps coordinate a task; it does not replace specialist instructions.
 
 | Skill | Focus | Guide |
 |---|---|---|
-| Vibe Coding | Software planning, implementation, engineering practices, and secure coding workflows. | [Open](Vibe%20coding/Skill-v1.md) |
-| Web Development | Frontend and backend architecture, implementation, security, testing, and release. | [Open](Web%20Development/Skill-v1.md) |
-| API Development | API contracts, REST and service design, authentication, validation, testing, and operations. | [Open](API%20Development/Skill-v1.md) |
-| Mobile App Development | Android and iOS architecture, implementation, device testing, privacy, and release. | [Open](Mobile%20App%20Development/Skill-v1.md) |
-| Database Engineering | Data modeling, schema design, query performance, security, and recovery. | [Open](Database%20Engineering/Skill-v1.md) |
-| Software Testing & QA | Test planning, automation strategy, defect reporting, and release quality. | [Open](Software%20Testing%20%26%20QA/Skill-v1.md) |
-| DevOps & Deployment | CI/CD, infrastructure automation, release strategies, observability, and rollback. | [Open](DevOps%20%26%20Deployment/Skill-v1.md) |
-| Cloud Engineering | Cloud architecture, infrastructure as code, identity, reliability, recovery, and cost. | [Open](Cloud%20Engineering/Skill-v1.md) |
-| Performance Engineering | Profiling, benchmarking, load testing, and performance regression prevention. | [Open](Performance%20Engineering/Skill-v1.md) |
-| Accessibility Engineering | Inclusive design, WCAG-oriented implementation, assistive technology testing, and remediation. | [Open](Accessibility%20Engineering/Skill-v1.md) |
-| Cybersecurity | Authorized security assessment, threat modeling, hardening, and remediation. | [Open](Cybersecurity/Skill-v1.md) |
-| Automation Engineering | Workflow automation, integrations, scheduling, retries, and safe recovery. | [Open](Automation%20Engineering/Skill-v1.md) |
+| Vibe Coding | Software planning, implementation, engineering practices, and secure coding workflows. | <https://github.com/zyvora-z/ZSKill/blob/main/Vibe%20coding/Skill-v1.md> |
+| Web Development | Frontend and backend architecture, implementation, security, testing, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Web%20Development/Skill-v1.md> |
+| API Development | API contracts, REST and service design, authentication, validation, testing, and operations. | <https://github.com/zyvora-z/ZSKill/blob/main/API%20Development/Skill-v1.md> |
+| Mobile App Development | Android and iOS architecture, implementation, device testing, privacy, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Mobile%20App%20Development/Skill-v1.md> |
+| Database Engineering | Data modeling, schema design, query performance, security, and recovery. | <https://github.com/zyvora-z/ZSKill/blob/main/Database%20Engineering/Skill-v1.md> |
+| Software Testing & QA | Test planning, automation strategy, defect reporting, and release quality. | <https://github.com/zyvora-z/ZSKill/blob/main/Software%20Testing%20%26%20QA/Skill-v1.md> |
+| DevOps & Deployment | CI/CD, infrastructure automation, release strategies, observability, and rollback. | <https://github.com/zyvora-z/ZSKill/blob/main/DevOps%20%26%20Deployment/Skill-v1.md> |
+| Cloud Engineering | Cloud architecture, infrastructure as code, identity, reliability, recovery, and cost. | <https://github.com/zyvora-z/ZSKill/blob/main/Cloud%20Engineering/Skill-v1.md> |
+| Performance Engineering | Profiling, benchmarking, load testing, and performance regression prevention. | <https://github.com/zyvora-z/ZSKill/blob/main/Performance%20Engineering/Skill-v1.md> |
+| Accessibility Engineering | Inclusive design, WCAG-oriented implementation, assistive technology testing, and remediation. | <https://github.com/zyvora-z/ZSKill/blob/main/Accessibility%20Engineering/Skill-v1.md> |
+| Cybersecurity | Authorized security assessment, threat modeling, hardening, and remediation. | <https://github.com/zyvora-z/ZSKill/blob/main/Cybersecurity/Skill-v1.md> |
+| Automation Engineering | Workflow automation, integrations, scheduling, retries, and safe recovery. | <https://github.com/zyvora-z/ZSKill/blob/main/Automation%20Engineering/Skill-v1.md> |
 
 ### AI and data
 
 | Skill | Focus | Guide |
 |---|---|---|
-| AI & Machine Learning Engineering | Data preparation, model selection, training, evaluation, deployment, and responsible AI. | [Open](AI%20%26%20Machine%20Learning%20Engineering/Skill-v1.md) |
-| Prompt Engineering | Reliable prompts, tool-using agents, structured outputs, and evaluation. | [Open](Prompt%20Engineering/Skill-v1.md) |
-| Data Engineering | Data ingestion, transformation pipelines, quality, governance, lineage, and operations. | [Open](Data%20Engineering/Skill-v1.md) |
-| Data Analytics | Exploratory analysis, metrics, statistical reasoning, visualization, and reporting. | [Open](Data%20Analytics/Skill-v1.md) |
+| AI & Machine Learning Engineering | Data preparation, model selection, training, evaluation, deployment, and responsible AI. | <https://github.com/zyvora-z/ZSKill/blob/main/AI%20%26%20Machine%20Learning%20Engineering/Skill-v1.md> |
+| Prompt Engineering | Reliable prompts, tool-using agents, structured outputs, and evaluation. | <https://github.com/zyvora-z/ZSKill/blob/main/Prompt%20Engineering/Skill-v1.md> |
+| Data Engineering | Data ingestion, transformation pipelines, quality, governance, lineage, and operations. | <https://github.com/zyvora-z/ZSKill/blob/main/Data%20Engineering/Skill-v1.md> |
+| Data Analytics | Exploratory analysis, metrics, statistical reasoning, visualization, and reporting. | <https://github.com/zyvora-z/ZSKill/blob/main/Data%20Analytics/Skill-v1.md> |
 
 ### Design, games, and media
 
 | Skill | Focus | Guide |
 |---|---|---|
-| UI/UX Design | User research, interaction design, accessible interfaces, prototyping, and design systems. | [Open](UI-UX%20Design/Skill-v1.md) |
-| Brand Identity Design | Brand strategy, visual identity systems, messaging, and guidelines. | [Open](Brand%20Identity%20Design/Skill-v1.md) |
-| Game Development | Game concepts, core loops, mechanics, architecture, playtesting, and release. | [Open](Game%20Development/Skill-v1.md) |
-| Game Art & Asset Design | Game-ready characters, environments, props, pipelines, and optimization. | [Open](Game%20Art%20%26%20Asset%20Design/Skill-v1.md) |
-| 3D Modeling & Animation | 3D modeling, UVs, materials, rigging, animation, and export workflows. | [Open](3D%20Modeling%20%26%20Animation/Skill-v1.md) |
-| 2D Animation | Creative direction and 2D animation production workflows. | [Open](2d%20animation/Skill-v1.md) |
-| Scenario Writing | Hooks, dialogue, pacing, standalone scripts, and platform-aware scenarios. | [Open](Scenario%20writing/Skill-v1.md) |
-| Short-Form Scenario Director | Short-form video planning, timing, dialogue, and visual beats. | [Open](2d%20animation/Short-Form-Scenario-Director-v1.md) |
-| Video Editing & Post-Production | Editing, storytelling, color, audio, captions, export, and quality control. | [Open](Video%20editing/Skill-v1.md) |
-| Game Audio Design | Interactive sound design, adaptive music, audio integration, optimization, and QA. | [Open](Game%20Audio%20Design/Skill-v1.md) |
-| Content Strategy | Audience research, content pillars, editorial planning, distribution, and measurement. | [Open](Content%20Strategy/Skill-v1.md) |
+| UI/UX Design | User research, interaction design, accessible interfaces, prototyping, and design systems. | <https://github.com/zyvora-z/ZSKill/blob/main/UI-UX%20Design/Skill-v1.md> |
+| Brand Identity Design | Brand strategy, visual identity systems, messaging, and guidelines. | <https://github.com/zyvora-z/ZSKill/blob/main/Brand%20Identity%20Design/Skill-v1.md> |
+| Game Development | Game concepts, core loops, mechanics, architecture, playtesting, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Development/Skill-v1.md> |
+| Game Art & Asset Design | Game-ready characters, environments, props, pipelines, and optimization. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Art%20%26%20Asset%20Design/Skill-v1.md> |
+| 3D Modeling & Animation | 3D modeling, UVs, materials, rigging, animation, and export workflows. | <https://github.com/zyvora-z/ZSKill/blob/main/3D%20Modeling%20%26%20Animation/Skill-v1.md> |
+| 2D Animation | Creative direction and 2D animation production workflows. | <https://github.com/zyvora-z/ZSKill/blob/main/2d%20animation/Skill-v1.md> |
+| Scenario Writing | Hooks, dialogue, pacing, standalone scripts, and platform-aware scenarios. | <https://github.com/zyvora-z/ZSKill/blob/main/Scenario%20writing/Skill-v1.md> |
+| Short-Form Scenario Director | Short-form video planning, timing, dialogue, and visual beats. | <https://github.com/zyvora-z/ZSKill/blob/main/2d%20animation/Short-Form-Scenario-Director-v1.md> |
+| Video Editing & Post-Production | Editing, storytelling, color, audio, captions, export, and quality control. | <https://github.com/zyvora-z/ZSKill/blob/main/Video%20editing/Skill-v1.md> |
+| Game Audio Design | Interactive sound design, adaptive music, audio integration, optimization, and QA. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Audio%20Design/Skill-v1.md> |
+| Content Strategy | Audience research, content pillars, editorial planning, distribution, and measurement. | <https://github.com/zyvora-z/ZSKill/blob/main/Content%20Strategy/Skill-v1.md> |
 
 ### Product, documentation, and open source
 
 | Skill | Focus | Guide |
 |---|---|---|
-| Product Management | Product discovery, outcomes, prioritization, requirements, launches, and learning. | [Open](Product%20Management/Skill-v1.md) |
-| Technical Writing | Developer documentation, tutorials, API references, runbooks, and explanations. | [Open](Technical%20Writing/Skill-v1.md) |
-| Open Source Project Management | Repository governance, contributor workflows, issue triage, security, and releases. | [Open](Open%20Source%20Project%20Management/Skill-v1.md) |
-| Technical SEO | Crawlability, indexation, site architecture, structured data, and technical search health. | [Open](Technical%20SEO/Skill-v1.md) |
+| Product Management | Product discovery, outcomes, prioritization, requirements, launches, and learning. | <https://github.com/zyvora-z/ZSKill/blob/main/Product%20Management/Skill-v1.md> |
+| Technical Writing | Developer documentation, tutorials, API references, runbooks, and explanations. | <https://github.com/zyvora-z/ZSKill/blob/main/Technical%20Writing/Skill-v1.md> |
+| Open Source Project Management | Repository governance, contributor workflows, issue triage, security, and releases. | <https://github.com/zyvora-z/ZSKill/blob/main/Open%20Source%20Project%20Management/Skill-v1.md> |
+| Technical SEO | Crawlability, indexation, site architecture, structured data, and technical search health. | <https://github.com/zyvora-z/ZSKill/blob/main/Technical%20SEO/Skill-v1.md> |
 
 ### Specialized technology and investigation
 
 | Skill | Focus | Guide |
 |---|---|---|
-| Reverse Engineering | Authorized analysis of software behavior, file formats, protocols, and binary components. | [Open](Reverse%20Engineering/Skill-v1.md) |
-| Embedded Systems Engineering | Firmware, microcontrollers, sensors, actuators, and resource-constrained devices. | [Open](Embedded%20Systems%20Engineering/Skill-v1.md) |
-| Game Design | Game concepts, rules, mechanics, progression, balancing, and player experience. | [Open](Game%20Design/Skill-v1.md) |
-| Technical Art | Art pipelines, shaders, procedural tools, optimization, and collaboration between artists and engineers. | [Open](Technical%20Art/Skill-v1.md) |
-| Blockchain Development | Smart contracts, decentralized applications, blockchain integrations, and secure transaction workflows. | [Open](Blockchain%20Development/Skill-v1.md) |
-| Operating Systems Engineering | Operating-system architecture, kernels, processes, memory, filesystems, drivers, and low-level tooling. | [Open](Operating%20Systems%20Engineering/Skill-v1.md) |
-| Robotics Engineering | Robot systems integrating mechanics, electronics, sensors, control, and software. | [Open](Robotics%20Engineering/Skill-v1.md) |
-| Digital Forensics | Preservation, examination, and reporting of digital evidence in authorized investigations. | [Open](Digital%20Forensics/Skill-v1.md) |
+| Reverse Engineering | Authorized analysis of software behavior, file formats, protocols, and binary components. | <https://github.com/zyvora-z/ZSKill/blob/main/Reverse%20Engineering/Skill-v1.md> |
+| Embedded Systems Engineering | Firmware, microcontrollers, sensors, actuators, and resource-constrained devices. | <https://github.com/zyvora-z/ZSKill/blob/main/Embedded%20Systems%20Engineering/Skill-v1.md> |
+| Game Design | Game concepts, rules, mechanics, progression, balancing, and player experience. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Design/Skill-v1.md> |
+| Technical Art | Art pipelines, shaders, procedural tools, optimization, and collaboration between artists and engineers. | <https://github.com/zyvora-z/ZSKill/blob/main/Technical%20Art/Skill-v1.md> |
+| Blockchain Development | Smart contracts, decentralized applications, blockchain integrations, and secure transaction workflows. | <https://github.com/zyvora-z/ZSKill/blob/main/Blockchain%20Development/Skill-v1.md> |
+| Operating Systems Engineering | Operating-system architecture, kernels, processes, memory, filesystems, drivers, and low-level tooling. | <https://github.com/zyvora-z/ZSKill/blob/main/Operating%20Systems%20Engineering/Skill-v1.md> |
+| Robotics Engineering | Robot systems integrating mechanics, electronics, sensors, control, and software. | <https://github.com/zyvora-z/ZSKill/blob/main/Robotics%20Engineering/Skill-v1.md> |
+| Digital Forensics | Preservation, examination, and reporting of digital evidence in authorized investigations. | <https://github.com/zyvora-z/ZSKill/blob/main/Digital%20Forensics/Skill-v1.md> |
 
 ### Orchestration
 
 | Skill | Focus | Guide |
 |---|---|---|
-| **ZSKill All-in-One** | Coordinates cross-disciplinary tasks, selects relevant skills, and recommends specialists. | [Open](ZSKill%20All-in-One/Skill-v1.md) |
+| **ZSKill All-in-One** | Coordinates cross-disciplinary tasks, selects relevant skills, and recommends specialists. | <https://github.com/zyvora-z/ZSKill/blob/main/ZSKill%20All-in-One/Skill-v1.md> |
 
 ## 🔗 Using multiple skills together
 
