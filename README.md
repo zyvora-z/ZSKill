@@ -2,11 +2,13 @@
 
 # ZSKill
 
-### Give AI the Skills to Create.
+### Turn AI from a general assistant into a focused specialist.
 
-A practical, evolving library of focused instructions for AI-assisted work.
+ZSKill is a practical, open-source collection of reusable AI instructions for building software, designing products, creating games and media, working with data, and solving technical problems.
 
-**40 skills · 1 all-in-one orchestrator · Open for contributions**
+Choose a skill. Give your AI a clear workflow. Get more structured, reviewable results.
+
+**40 focused skills · 1 All-in-One guide · Free and open source**
 
 [![Skills](https://img.shields.io/badge/Skills-40-8257E5?style=for-the-badge)](#-skill-directory)
 [![Version](https://img.shields.io/badge/Collection-v1.1.0-2563eb?style=for-the-badge)](CHANGELOG.md)
@@ -24,33 +26,50 @@ A practical, evolving library of focused instructions for AI-assisted work.
 
 ## What is ZSKill?
 
-ZSKill is a library of reusable AI skill files. Each skill defines a role, scope, workflow, quality standards, and expected deliverables for a particular discipline. These are portable Markdown instruction files, not standalone software or executable plugins.
+Most AI assistants can answer questions. Getting consistent work from them often takes more: clear roles, repeatable steps, quality checks, and well-defined deliverables.
 
-## Why use it?
+ZSKill gives you those building blocks. Every skill is a reusable Markdown guide that tells an AI how to approach a specific kind of work—from planning an API to reviewing security, designing a game, or producing content. They are instruction files, not standalone software or executable plugins.
 
-- **Focused workflows:** clear responsibilities and practical steps.
-- **Useful deliverables:** outputs shaped around the task.
-- **Quality controls:** verification, testing, and review where relevant.
-- **Responsible by design:** attention to privacy, security, accuracy, and limitations.
-- **Composable:** combine relevant skills for cross-disciplinary work.
+## What do you get?
 
-## ⚡ Quick Start
+- **Less vague prompting:** start with a defined role, scope, and workflow.
+- **More useful outputs:** each guide describes the deliverables the task should produce.
+- **Built-in quality thinking:** testing, verification, review, and security checks where relevant.
+- **A broad toolkit:** software, AI, data, design, games, media, product, and specialist engineering.
+- **Flexible use:** copy one skill for a focused task or combine guides for a larger project.
 
-1. Browse the [Skill Directory](#-skill-directory).
-2. Choose the skill that matches your task.
-3. Open its Markdown file and copy the complete instructions.
-4. Add them to your AI tool using its supported skills, system-instructions, or prompt workflow.
-5. Describe your task, constraints, context, and expected deliverable.
-6. Review the result and request verification where needed.
+## Who is it for?
+
+Developers, makers, designers, students, indie creators, technical teams, and anyone who wants a more structured way to work with AI.
+
+## ⚡ Try ZSKill in 3 steps
+
+**1. Pick a guide.** Browse the [Skill Directory](#-skill-directory) and open the skill that matches your task.
+
+**2. Give it to your AI.** Copy the complete Markdown instructions into your AI tool's supported skills, project instructions, system-instructions, or prompt workflow.
+
+**3. Describe the job.** State your goal, context, constraints, and expected output. Ask the AI to follow the guide and show what it could not verify.
+
+### Your first prompt
+
+```text
+Use the ZSKill Web Development guide for this task.
+Build a responsive landing page for my project.
+First identify missing requirements and state your assumptions.
+Then propose the structure, implement the files, and provide
+clear steps to test the result. Do not claim tests passed unless
+it actually ran them.
+```
 
 **Compatibility note:** Setup differs between AI platforms. ZSKill does not claim a universal one-click installer or automatic integration with every platform.
 
-## 🧭 Choosing the right skill
+## 🧭 Choose the right way to work
 
-- Use one dedicated skill for a focused task.
-- Combine dedicated skills when a project crosses disciplines.
-- Use **ZSKill All-in-One** to coordinate broad requests.
-- For deep specialist work, connect the dedicated skill too. All-in-One coordinates; it does not replace specialist depth.
+- **One clear task?** Use its dedicated skill.
+- **A project with several disciplines?** Combine the relevant guides.
+- **Not sure where to start?** Begin with [ZSKill All-in-One](ZSKill%20All-in-One/Skill-v1.md), then add specialist guides for deeper work.
+
+All-in-One helps coordinate a task; it does not replace specialist instructions.
 
 ## 🧩 Skill Directory
 
@@ -130,9 +149,9 @@ Identify deliverables and dependencies, assign each part to the relevant dedicat
 
 **Specialist recommendation:** Start with All-in-One for broad tasks, then add the dedicated skill when deeper expertise and tighter instructions are needed.
 
-## 💡 Examples
+## 💡 See it in action
 
-See [Examples & Usage Patterns](examples/README.md) for sample prompts and guidance on combining skills.
+Explore [copy-ready prompts and real usage patterns](examples/README.md) to see how a single skill, a combination of skills, or All-in-One can support a project.
 
 ## 🌐 Language and compatibility
 
@@ -182,7 +201,7 @@ We welcome skill ideas, corrections, examples, documentation improvements, and q
 - **GitHub:** [ZYVORA](https://github.com/zyvora-z)
 - **Issues:** [Report a bug or suggest an improvement](../../issues)
 
-If ZSKill helps your work, consider starring the repository and sharing it with others.
+If ZSKill makes your AI workflow clearer, **give the repository a ⭐**, try a guide on a real task, and tell us what worked or what needs improvement. Useful feedback and contributions help the project grow.
 
 ---
 
