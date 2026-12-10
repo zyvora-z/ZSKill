@@ -46,6 +46,23 @@ Instead of relying on vague prompts, use a structured skill to make the assistan
 | **Scenario Writing** | Developing standalone scripts, hooks, dialogue, pacing, and platform-aware scenarios. | [Open skill](Scenario%20writing/Skill-v1.md) |
 | **Video Editing & Post-Production** | Editing workflows, storytelling, color, audio, captions, export, and quality control. | [Open skill](Video%20editing/Skill-v1.md) |
 
+| **Web Development** | Frontend and backend web application architecture, implementation, security, testing, and release. | [Open skill](Web%20Development/Skill-v1.md) |
+| **API Development** | API contracts, REST and service design, authentication, validation, testing, and operations. | [Open skill](API%20Development/Skill-v1.md) |
+| **DevOps & Deployment** | CI/CD, infrastructure automation, release strategies, observability, and rollback. | [Open skill](DevOps%20%26%20Deployment/Skill-v1.md) |
+| **Mobile App Development** | Android and iOS architecture, implementation, device testing, privacy, and release. | [Open skill](Mobile%20App%20Development/Skill-v1.md) |
+| **AI & Machine Learning Engineering** | Data preparation, model selection, training, evaluation, deployment, and responsible AI. | [Open skill](AI%20%26%20Machine%20Learning%20Engineering/Skill-v1.md) |
+| **Cloud Engineering** | Cloud architecture, infrastructure as code, identity, reliability, disaster recovery, and cost. | [Open skill](Cloud%20Engineering/Skill-v1.md) |
+| **Automation Engineering** | Reliable workflow automation, integrations, scheduling, retries, and safe recovery. | [Open skill](Automation%20Engineering/Skill-v1.md) |
+| **Data Engineering** | Data ingestion, transformation pipelines, quality, governance, lineage, and operations. | [Open skill](Data%20Engineering/Skill-v1.md) |
+| **Data Analytics** | Exploratory analysis, metrics, statistical reasoning, visualization, and decision-ready reporting. | [Open skill](Data%20Analytics/Skill-v1.md) |
+| **Product Management** | Product discovery, outcome definition, prioritization, requirements, launches, and learning. | [Open skill](Product%20Management/Skill-v1.md) |
+| **Technical Writing** | Developer documentation, tutorials, API references, runbooks, and technical explanations. | [Open skill](Technical%20Writing/Skill-v1.md) |
+| **Open Source Project Management** | Repository governance, contributor workflows, issue triage, security, and releases. | [Open skill](Open%20Source%20Project%20Management/Skill-v1.md) |
+| **Performance Engineering** | Profiling, benchmarking, load testing, bottleneck diagnosis, and performance regression prevention. | [Open skill](Performance%20Engineering/Skill-v1.md) |
+| **Accessibility Engineering** | Inclusive design, WCAG-oriented implementation, assistive technology testing, and remediation. | [Open skill](Accessibility%20Engineering/Skill-v1.md) |
+| **Technical SEO** | Crawlability, indexation, site architecture, structured data, and technical search health. | [Open skill](Technical%20SEO/Skill-v1.md) |
+| **Game Audio Design** | Interactive sound design, adaptive music, audio integration, optimization, and QA. | [Open skill](Game%20Audio%20Design/Skill-v1.md) |
+
 New skills and improvements will be added as the library grows.
 
 ## ⚡ Quick Start
