@@ -4,11 +4,17 @@
 
 ### Give AI the Skills to Create.
 
-A curated, evolving collection of practical instruction sets for AI-assisted creative and engineering workflows.
+**A practical skill library for better AI workflows.**
 
-**Built by [ZYVORA](https://github.com/zyvora-z)**
+Focused, reusable instructions for building, creating, and shipping better work with AI.
 
-[Explore Skills](#-available-skills) · [Use a Skill](#-how-to-use) · [Contribute](CONTRIBUTING.md) · [Request a Skill](../../issues/new?template=skill_request.md)
+[![Skills](https://img.shields.io/badge/AI_Skills-Explore-8257E5?style=for-the-badge)](#-available-skills)
+[![Contributions](https://img.shields.io/badge/Contributions-Welcome-20A779?style=for-the-badge)](CONTRIBUTING.md)
+[![License](https://img.shields.io/badge/License-See_repository-64748b?style=for-the-badge)](#-project-information)
+
+**Created and maintained by [ZYVORA](https://github.com/zyvora-z)**
+
+[Explore Skills](#-available-skills) · [Quick Start](#-quick-start) · [Contribute](CONTRIBUTING.md) · [Request a Skill](../../issues/new?template=skill_request.md)
 
 </div>
 
@@ -31,6 +37,18 @@ Instead of relying on vague prompts, use a structured skill to make the assistan
 | **Video Editing & Post-Production** | A dedicated skill directory for video editing workflows; the guide is currently being developed. | [Open folder](Video%20editing/) |
 
 New skills and improvements will be added as the library grows.
+
+## ⚡ Quick Start
+
+**Get started in under a minute:**
+
+1. Choose a skill from the [catalog](#-available-skills).
+2. Open its Markdown file.
+3. Copy the complete instructions.
+4. Add them to your AI assistant's skill or custom-instructions workflow.
+5. Give the assistant your task and relevant context.
+
+> Tip: Treat each skill as a reusable workflow, not just a one-time prompt.
 
 ## 🚀 How to Use
 
@@ -73,12 +91,27 @@ To propose a new skill, [open a Skill Request](../../issues/new?template=skill_r
 
 The roadmap may change as priorities and community feedback evolve.
 
-## 🏷️ Project
+## 🏷️ Project Information
 
-**ZSKill** is a project by **ZYVORA**.
+| Field | Details |
+|---|---|
+| Project | **ZSKill** |
+| Organization | **ZYVORA** |
+| GitHub | [github.com/zyvora-z](https://github.com/zyvora-z) |
+| Repository | [zyvora-z/ZSKill](https://github.com/zyvora-z/ZSKill) |
+| Main purpose | Reusable AI skills and structured workflows |
+| Project status | Actively evolving |
 
-- Organization: [zyvora-z](https://github.com/zyvora-z)
-- Repository: [zyvora-z/ZSKill](https://github.com/zyvora-z/ZSKill)
+## 📬 Contact & Community
+
+Have a question, idea, or collaboration proposal? Reach the ZYVORA team through the channels below.
+
+- **Email:** [Zyvoraoffical0@gmail.com](mailto:Zyvoraoffical0@gmail.com)
+- **Instagram:** [@Zyvora_offical](https://www.instagram.com/Zyvora_offical/)
+- **GitHub Organization:** [github.com/zyvora-z](https://github.com/zyvora-z)
+- **ZSKill Repository:** [github.com/zyvora-z/ZSKill](https://github.com/zyvora-z/ZSKill)
+
+For technical issues and feature ideas, please use the repository's [Issues](../../issues) so discussions stay organized.
 
 If ZSKill is useful to you, consider starring the repository, sharing it with someone who may benefit, or contributing an improvement.
 
