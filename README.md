@@ -70,9 +70,6 @@ ZSKill is a library of reusable AI skill files. Each skill defines a role, scope
 | Accessibility Engineering | Inclusive design, WCAG-oriented implementation, assistive technology testing, and remediation. | [Open](Accessibility%20Engineering/Skill-v1.md) |
 | Cybersecurity | Authorized security assessment, threat modeling, hardening, and remediation. | [Open](Cybersecurity/Skill-v1.md) |
 | Automation Engineering | Workflow automation, integrations, scheduling, retries, and safe recovery. | [Open](Automation%20Engineering/Skill-v1.md) |
-| **Reverse Engineering** | Authorized analysis of software behavior, file formats, protocols, and binaries. | [Open](Reverse%20Engineering/Skill-v1.md) |
-| **Embedded Systems Engineering** | Firmware, microcontrollers, sensors, actuators, and constrained devices. | [Open](Embedded%20Systems%20Engineering/Skill-v1.md) |
-| **Operating Systems Engineering** | Kernels, processes, memory, filesystems, drivers, and low-level systems software. | [Open](Operating%20Systems%20Engineering/Skill-v1.md) |
 
 ### AI and data
 
@@ -98,8 +95,6 @@ ZSKill is a library of reusable AI skill files. Each skill defines a role, scope
 | Video Editing & Post-Production | Editing, storytelling, color, audio, captions, export, and quality control. | [Open](Video%20editing/Skill-v1.md) |
 | Game Audio Design | Interactive sound design, adaptive music, audio integration, optimization, and QA. | [Open](Game%20Audio%20Design/Skill-v1.md) |
 | Content Strategy | Audience research, content pillars, editorial planning, distribution, and measurement. | [Open](Content%20Strategy/Skill-v1.md) |
-| **Game Design** | Core loops, mechanics, progression, level design, balance, and player experience. | [Open](Game%20Design/Skill-v1.md) |
-| **Technical Art** | Shaders, art pipelines, procedural tools, rendering, and asset optimization. | [Open](Technical%20Art/Skill-v1.md) |
 
 ### Product, documentation, and open source
 
