@@ -6,10 +6,10 @@
 
 A practical, evolving library of focused instructions for AI-assisted work.
 
-**32 skills · 1 all-in-one orchestrator · Open for contributions**
+**40 skills · 1 all-in-one orchestrator · Open for contributions**
 
-[![Skills](https://img.shields.io/badge/Skills-32-8257E5?style=for-the-badge)](#-skill-directory)
-[![Version](https://img.shields.io/badge/Collection-v1.0.0-2563eb?style=for-the-badge)](CHANGELOG.md)
+[![Skills](https://img.shields.io/badge/Skills-40-8257E5?style=for-the-badge)](#-skill-directory)
+[![Version](https://img.shields.io/badge/Collection-v1.1.0-2563eb?style=for-the-badge)](CHANGELOG.md)
 [![Contributions](https://img.shields.io/badge/Contributions-Welcome-20A779?style=for-the-badge)](CONTRIBUTING.md)
 
 **Created and maintained by [ZYVORA](https://github.com/zyvora-z)**
@@ -24,35 +24,33 @@ A practical, evolving library of focused instructions for AI-assisted work.
 
 ## What is ZSKill?
 
-ZSKill is a library of reusable AI skill files. Each skill defines a role, scope, workflow, quality standards, and expected deliverables for a particular discipline.
-
-Use a focused skill to give an AI assistant clearer instructions and a more repeatable process. Skills are written as portable Markdown files; they are guidance documents, not standalone software or executable plugins.
+ZSKill is a library of reusable AI skill files. Each skill defines a role, scope, workflow, quality standards, and expected deliverables for a particular discipline. These are portable Markdown instruction files, not standalone software or executable plugins.
 
 ## Why use it?
 
-- **Focused workflows:** clear responsibilities and step-by-step processes.
-- **Practical deliverables:** outputs shaped around the task, not generic advice.
+- **Focused workflows:** clear responsibilities and practical steps.
+- **Useful deliverables:** outputs shaped around the task.
 - **Quality controls:** verification, testing, and review where relevant.
 - **Responsible by design:** attention to privacy, security, accuracy, and limitations.
-- **Composable:** combine relevant skills for work that crosses disciplines.
+- **Composable:** combine relevant skills for cross-disciplinary work.
 
 ## ⚡ Quick Start
 
-1. Open the [Skill Directory](#-skill-directory).
-2. Choose the skill that best matches your task.
+1. Browse the [Skill Directory](#-skill-directory).
+2. Choose the skill that matches your task.
 3. Open its Markdown file and copy the complete instructions.
-4. Add the instructions to your AI tool using that tool's supported skills, system-instructions, or prompt workflow.
+4. Add them to your AI tool using its supported skills, system-instructions, or prompt workflow.
 5. Describe your task, constraints, context, and expected deliverable.
-6. Review the result and ask for corrections or verification where needed.
+6. Review the result and request verification where needed.
 
-**Important:** The setup process differs between AI platforms. ZSKill does not claim a universal one-click installer or automatic integration with every AI tool.
+**Compatibility note:** Setup differs between AI platforms. ZSKill does not claim a universal one-click installer or automatic integration with every platform.
 
 ## 🧭 Choosing the right skill
 
-- Start with **one dedicated skill** when the task belongs to a single discipline.
-- Combine **two or more dedicated skills** when a project genuinely crosses domains.
-- Use **ZSKill All-in-One** when the request is broad or spans several disciplines.
-- For deep specialist work, connect or provide the **dedicated skill for that task**. All-in-One can coordinate the work, but it is not a replacement for every specialist instruction set.
+- Use one dedicated skill for a focused task.
+- Combine dedicated skills when a project crosses disciplines.
+- Use **ZSKill All-in-One** to coordinate broad requests.
+- For deep specialist work, connect the dedicated skill too. All-in-One coordinates; it does not replace specialist depth.
 
 ## 🧩 Skill Directory
 
@@ -72,6 +70,9 @@ Use a focused skill to give an AI assistant clearer instructions and a more repe
 | Accessibility Engineering | Inclusive design, WCAG-oriented implementation, assistive technology testing, and remediation. | [Open](Accessibility%20Engineering/Skill-v1.md) |
 | Cybersecurity | Authorized security assessment, threat modeling, hardening, and remediation. | [Open](Cybersecurity/Skill-v1.md) |
 | Automation Engineering | Workflow automation, integrations, scheduling, retries, and safe recovery. | [Open](Automation%20Engineering/Skill-v1.md) |
+| **Reverse Engineering** | Authorized analysis of software behavior, file formats, protocols, and binaries. | [Open](Reverse%20Engineering/Skill-v1.md) |
+| **Embedded Systems Engineering** | Firmware, microcontrollers, sensors, actuators, and constrained devices. | [Open](Embedded%20Systems%20Engineering/Skill-v1.md) |
+| **Operating Systems Engineering** | Kernels, processes, memory, filesystems, drivers, and low-level systems software. | [Open](Operating%20Systems%20Engineering/Skill-v1.md) |
 
 ### AI and data
 
@@ -97,6 +98,8 @@ Use a focused skill to give an AI assistant clearer instructions and a more repe
 | Video Editing & Post-Production | Editing, storytelling, color, audio, captions, export, and quality control. | [Open](Video%20editing/Skill-v1.md) |
 | Game Audio Design | Interactive sound design, adaptive music, audio integration, optimization, and QA. | [Open](Game%20Audio%20Design/Skill-v1.md) |
 | Content Strategy | Audience research, content pillars, editorial planning, distribution, and measurement. | [Open](Content%20Strategy/Skill-v1.md) |
+| **Game Design** | Core loops, mechanics, progression, level design, balance, and player experience. | [Open](Game%20Design/Skill-v1.md) |
+| **Technical Art** | Shaders, art pipelines, procedural tools, rendering, and asset optimization. | [Open](Technical%20Art/Skill-v1.md) |
 
 ### Product, documentation, and open source
 
@@ -107,39 +110,53 @@ Use a focused skill to give an AI assistant clearer instructions and a more repe
 | Open Source Project Management | Repository governance, contributor workflows, issue triage, security, and releases. | [Open](Open%20Source%20Project%20Management/Skill-v1.md) |
 | Technical SEO | Crawlability, indexation, site architecture, structured data, and technical search health. | [Open](Technical%20SEO/Skill-v1.md) |
 
+### Specialized technology and investigation
+
+| Skill | Focus | Guide |
+|---|---|---|
+| Reverse Engineering | Authorized analysis of software behavior, file formats, protocols, and binary components. | [Open](Reverse%20Engineering/Skill-v1.md) |
+| Embedded Systems Engineering | Firmware, microcontrollers, sensors, actuators, and resource-constrained devices. | [Open](Embedded%20Systems%20Engineering/Skill-v1.md) |
+| Game Design | Game concepts, rules, mechanics, progression, balancing, and player experience. | [Open](Game%20Design/Skill-v1.md) |
+| Technical Art | Art pipelines, shaders, procedural tools, optimization, and collaboration between artists and engineers. | [Open](Technical%20Art/Skill-v1.md) |
+| Blockchain Development | Smart contracts, decentralized applications, blockchain integrations, and secure transaction workflows. | [Open](Blockchain%20Development/Skill-v1.md) |
+| Operating Systems Engineering | Operating-system architecture, kernels, processes, memory, filesystems, drivers, and low-level tooling. | [Open](Operating%20Systems%20Engineering/Skill-v1.md) |
+| Robotics Engineering | Robot systems integrating mechanics, electronics, sensors, control, and software. | [Open](Robotics%20Engineering/Skill-v1.md) |
+| Digital Forensics | Preservation, examination, and reporting of digital evidence in authorized investigations. | [Open](Digital%20Forensics/Skill-v1.md) |
+| **Blockchain Development** | Smart contracts, decentralized applications, wallet integration, and contract security. | [Open](Blockchain%20Development/Skill-v1.md) |
+| **Robotics Engineering** | Robot mechanics, electronics, sensing, control, and autonomous systems. | [Open](Robotics%20Engineering/Skill-v1.md) |
+| **Digital Forensics** | Authorized evidence preservation, examination, timelines, and incident reporting. | [Open](Digital%20Forensics/Skill-v1.md) |
+
 ### Orchestration
 
 | Skill | Focus | Guide |
 |---|---|---|
-| **ZSKill All-in-One** | Coordinates cross-disciplinary tasks, selects relevant skills, and recommends dedicated specialists for deeper work. | [Open](ZSKill%20All-in-One/Skill-v1.md) |
+| **ZSKill All-in-One** | Coordinates cross-disciplinary tasks, selects relevant skills, and recommends specialists. | [Open](ZSKill%20All-in-One/Skill-v1.md) |
 
 ## 🔗 Using multiple skills together
 
-For a multi-discipline project, identify the deliverables and dependencies first. Then assign each part to the most relevant dedicated skill. Keep one skill responsible for coordination, resolve conflicting requirements explicitly, and verify the integrated result.
+Identify deliverables and dependencies, assign each part to the relevant dedicated skill, and verify the integrated result. The repository files do not automatically load or execute one another; provide the selected instructions through your AI platform's supported workflow.
 
-**Specialist recommendation:** You can start with ZSKill All-in-One, but connecting the dedicated skill for the task is recommended when you need deeper expertise, tighter instructions, and a more focused result.
-
-The files in this repository do not automatically load or execute one another. Add the selected skill instructions to your AI workflow as supported by your platform.
+**Specialist recommendation:** Start with All-in-One for broad tasks, then add the dedicated skill when deeper expertise and tighter instructions are needed.
 
 ## 💡 Examples
 
-See [Examples & Usage Patterns](examples/README.md) for sample prompts and guidance on choosing and combining skills.
+See [Examples & Usage Patterns](examples/README.md) for sample prompts and guidance on combining skills.
 
 ## 🌐 Language and compatibility
 
-- Skill instruction files are currently written primarily in **English**.
-- You can describe your task in the language supported by your AI assistant; the assistant's response language depends on your instructions and platform.
-- Markdown makes the files portable, but installation and tool support vary by platform.
-- Always check a skill's scope and requirements before using it in a production workflow.
+- Skill files are currently written primarily in **English**.
+- Response language depends on your AI tool and instructions.
+- Markdown is portable, but installation and tool support vary by platform.
+- Check each skill's scope before using it in production.
 
 ## 🤝 Contributing
 
 We welcome skill ideas, corrections, examples, documentation improvements, and quality reviews.
 
 1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
-2. Check existing skills and open issues to avoid duplicates.
-3. For a substantial new skill, propose its scope before implementation.
-4. Submit a focused change with clear instructions and a useful quality checklist.
+2. Check existing skills and issues to avoid duplicates.
+3. Propose the scope of substantial new skills before implementation.
+4. Submit focused changes with actionable instructions and quality checks.
 
 [Open an issue](../../issues) · [Request a skill](../../issues/new?template=skill_request.md)
 
@@ -147,11 +164,11 @@ We welcome skill ideas, corrections, examples, documentation improvements, and q
 
 - [x] Establish a reusable skill library.
 - [x] Add engineering, AI, data, creative, game, and media workflows.
-- [x] Publish ZSKill All-in-One orchestration guidance.
-- [x] Add project website and contribution entry points.
+- [x] Publish ZSKill All-in-One.
+- [x] Expand the collection to 40 skills.
 - [ ] Expand tested examples for individual skills.
 - [ ] Improve review and validation processes.
-- [ ] Expand language coverage based on community needs.
+- [ ] Expand language coverage.
 
 ## 🏷️ Project Information
 
@@ -162,8 +179,8 @@ We welcome skill ideas, corrections, examples, documentation improvements, and q
 | Official website | [zyvora-z.github.io](https://zyvora-z.github.io/) |
 | GitHub organization | [github.com/zyvora-z](https://github.com/zyvora-z) |
 | Repository | [zyvora-z/ZSKill](https://github.com/zyvora-z/ZSKill) |
-| Collection version | 1.0.0 |
-| Skill count | 32 |
+| Collection version | 1.1.0 |
+| Skill count | **40** |
 | Format | Markdown instruction files |
 
 ## 📬 Contact
