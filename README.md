@@ -31,10 +31,20 @@ Instead of relying on vague prompts, use a structured skill to make the assistan
 | Skill | What it helps with | Guide |
 |---|---|---|
 | **Vibe Coding** | Software planning, implementation, engineering practices, and secure coding workflows. | [Open skill](Vibe%20coding/Skill-v1.md) |
+| **UI/UX Design** | User research, interaction design, accessible interfaces, prototyping, and design systems. | [Open skill](UI-UX%20Design/Skill-v1.md) |
+| **Cybersecurity** | Authorized security assessment, threat modeling, hardening, and remediation. | [Open skill](Cybersecurity/Skill-v1.md) |
+| **Software Testing & QA** | Risk-based test planning, automation strategy, defect reporting, and release quality. | [Open skill](Software%20Testing%20%26%20QA/Skill-v1.md) |
+| **Database Engineering** | Data modeling, schema design, query performance, security, and recovery. | [Open skill](Database%20Engineering/Skill-v1.md) |
+| **Game Development** | Game concepts, core loops, mechanics, architecture, playtesting, and release. | [Open skill](Game%20Development/Skill-v1.md) |
+| **Prompt Engineering** | Reliable prompts, tool-using agents, structured outputs, and evaluation. | [Open skill](Prompt%20Engineering/Skill-v1.md) |
+| **Brand Identity Design** | Brand strategy, visual identity systems, messaging, and guidelines. | [Open skill](Brand%20Identity%20Design/Skill-v1.md) |
+| **Content Strategy** | Audience research, content pillars, editorial planning, distribution, and measurement. | [Open skill](Content%20Strategy/Skill-v1.md) |
+| **Game Art & Asset Design** | Game-ready characters, environments, props, asset pipelines, and optimization. | [Open skill](Game%20Art%20%26%20Asset%20Design/Skill-v1.md) |
+| **3D Modeling & Animation** | 3D modeling, UVs, materials, rigging, animation, and export workflows. | [Open skill](3D%20Modeling%20%26%20Animation/Skill-v1.md) |
 | **2D Animation** | Creative direction and browser-based 2D animation production workflows. | [Open skill](2d%20animation/Skill-v1.md) |
 | **Short-Form Scenario Director** | Planning and directing short-form video scenarios, including timing, dialogue, and visual beats. | [Open skill](2d%20animation/Short-Form-Scenario-Director-v1.md) |
 | **Scenario Writing** | Developing standalone scripts, hooks, dialogue, pacing, and platform-aware scenarios. | [Open skill](Scenario%20writing/Skill-v1.md) |
-| **Video Editing & Post-Production** | A dedicated skill directory for video editing workflows; the guide is currently being developed. | [Open folder](Video%20editing/) |
+| **Video Editing & Post-Production** | Editing workflows, storytelling, color, audio, captions, export, and quality control. | [Open skill](Video%20editing/Skill-v1.md) |
 
 New skills and improvements will be added as the library grows.
 
@@ -84,8 +94,8 @@ To propose a new skill, [open a Skill Request](../../issues/new?template=skill_r
 
 - [x] Establish the initial skill collection.
 - [x] Add dedicated scenario-writing and animation workflows.
-- [ ] Complete the Video Editing skill.
-- [ ] Add more practical engineering, creative, and AI workflow skills.
+- [x] Complete the Video Editing skill.
+- [x] Expand the library with engineering, creative, game-development, and AI workflow skills.
 - [ ] Improve examples and usage guidance for each skill.
 - [ ] Expand community contribution and review processes.
 
