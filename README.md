@@ -63,6 +63,8 @@ Instead of relying on vague prompts, use a structured skill to make the assistan
 | **Technical SEO** | Crawlability, indexation, site architecture, structured data, and technical search health. | [Open skill](Technical%20SEO/Skill-v1.md) |
 | **Game Audio Design** | Interactive sound design, adaptive music, audio integration, optimization, and QA. | [Open skill](Game%20Audio%20Design/Skill-v1.md) |
 
+| **ZSKill All-in-One** | Unified orchestrator that routes work across the skill library and recommends dedicated specialist skills for deeper, focused results. | [Open skill](ZSKill%20All-in-One/Skill-v1.md) |
+
 New skills and improvements will be added as the library grows.
 
 ## ⚡ Quick Start
