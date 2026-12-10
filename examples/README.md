@@ -1,10 +1,10 @@
-# ZSKill — Examples & Usage Patterns
+# Put ZSKill to Work — Examples & Copy-Ready Prompts
 
-This page demonstrates how to choose and provide ZSKill instructions. These are illustrative prompt templates, not claims that a skill runs automatically.
+Use these examples to see how ZSKill guides can shape an AI task. Copy a prompt, adapt the project details, and provide the linked skill instructions to your AI tool. These are prompt templates—not automatic integrations or claims that code has been executed.
 
-## 1. Use one dedicated skill
+## 1. Build a website with one skill
 
-Choose one skill when the task has a clear discipline.
+Best when the task has one clear discipline. Open the [Web Development guide](../Web%20Development/Skill-v1.md), provide its complete instructions, then try this prompt:
 
 **Example: Web Development**
 
@@ -19,9 +19,9 @@ the architecture, implement the required files, and provide test steps.
 Do not claim that code was executed unless it was actually tested.
 ```
 
-## 2. Combine dedicated skills
+## 2. Plan and build a product with a skill team
 
-Choose multiple skills when the deliverable crosses disciplines.
+Best when one project needs several disciplines. Provide the relevant guides and use this prompt:
 
 **Example: a small online store**
 
@@ -34,13 +34,13 @@ Choose multiple skills when the deliverable crosses disciplines.
 
 Provide the relevant skill instructions to the AI tool. The files do not automatically connect or load each other.
 
-## 3. Start with All-in-One, then specialize
+## 3. Start when you do not know which skill you need
 
-Use [ZSKill All-in-One](../ZSKill%20All-in-One/Skill-v1.md) to classify a broad request and identify the relevant disciplines.
+Give your AI the [ZSKill All-in-One guide](../ZSKill%20All-in-One/Skill-v1.md) and ask it to break down the request:
 
 Then add the dedicated skill or skills for the critical parts of the work. For deep specialist tasks, using the dedicated skill is recommended.
 
-## 4. A useful task brief
+## 4. Give your AI a better brief
 
 A strong request usually includes:
 
@@ -51,7 +51,7 @@ A strong request usually includes:
 - **Acceptance criteria:** how will the result be judged?
 - **Verification:** what must be tested, cited, or reviewed?
 
-## 5. Before accepting the result
+## 5. Check the result before shipping
 
 - Check that the output meets the stated requirements.
 - Review assumptions and any missing information.
@@ -62,4 +62,4 @@ A strong request usually includes:
 
 ---
 
-**Tip:** A focused skill is usually the best starting point for a focused task. Use All-in-One to coordinate broader work, not to replace specialist guidance.
+**Ready to try it?** Choose a guide from the [main skill directory](../README.md#-skill-directory), paste its instructions into your AI tool, and test it on a real task. Start focused; combine guides only when the work genuinely needs them.
