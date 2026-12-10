@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ZSKill documentation
+    url: https://github.com/zyvora-z/ZSKill/blob/main/README.md
+    about: Read the project overview and existing skills before opening an issue.
+  - name: ZYVORA website
+    url: https://zyvora-z.github.io/
+    about: Learn more about the ZYVORA ecosystem.
