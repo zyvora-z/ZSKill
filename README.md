@@ -122,9 +122,6 @@ ZSKill is a library of reusable AI skill files. Each skill defines a role, scope
 | Operating Systems Engineering | Operating-system architecture, kernels, processes, memory, filesystems, drivers, and low-level tooling. | [Open](Operating%20Systems%20Engineering/Skill-v1.md) |
 | Robotics Engineering | Robot systems integrating mechanics, electronics, sensors, control, and software. | [Open](Robotics%20Engineering/Skill-v1.md) |
 | Digital Forensics | Preservation, examination, and reporting of digital evidence in authorized investigations. | [Open](Digital%20Forensics/Skill-v1.md) |
-| **Blockchain Development** | Smart contracts, decentralized applications, wallet integration, and contract security. | [Open](Blockchain%20Development/Skill-v1.md) |
-| **Robotics Engineering** | Robot mechanics, electronics, sensing, control, and autonomous systems. | [Open](Robotics%20Engineering/Skill-v1.md) |
-| **Digital Forensics** | Authorized evidence preservation, examination, timelines, and incident reporting. | [Open](Digital%20Forensics/Skill-v1.md) |
 
 ### Orchestration
 
