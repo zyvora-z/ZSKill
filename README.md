@@ -8,7 +8,7 @@ ZSKill is a practical, open-source collection of reusable AI instructions for bu
 
 Choose a skill. Give your AI a clear workflow. Get more structured, reviewable results.
 
-**40 focused skills · 1 All-in-One guide · Free and open source**
+**39 specialist skills · 1 All-in-One guide · 40 guides total · Free and open source**
 
 [![Skills](https://img.shields.io/badge/Skills-40-8257E5?style=for-the-badge)](#-skill-directory)
 [![Version](https://img.shields.io/badge/Collection-v1.1.0-2563eb?style=for-the-badge)](CHANGELOG.md)
@@ -176,7 +176,7 @@ We welcome skill ideas, corrections, examples, documentation improvements, and q
 - [x] Establish a reusable skill library.
 - [x] Add engineering, AI, data, creative, game, and media workflows.
 - [x] Publish ZSKill All-in-One.
-- [x] Expand the collection to 40 skills.
+- [x] Publish 40 guides: 39 specialist skills and 1 All-in-One guide.
 - [ ] Expand tested examples for individual skills.
 - [ ] Improve review and validation processes.
 - [ ] Expand language coverage.
@@ -191,7 +191,7 @@ We welcome skill ideas, corrections, examples, documentation improvements, and q
 | GitHub organization | [github.com/zyvora-z](https://github.com/zyvora-z) |
 | Repository | [zyvora-z/ZSKill](https://github.com/zyvora-z/ZSKill) |
 | Collection version | 1.1.0 |
-| Skill count | **40** |
+| Skill count | **40 guides (39 specialist + 1 All-in-One)** |
 | Format | Markdown instruction files |
 
 ## 📬 Contact
