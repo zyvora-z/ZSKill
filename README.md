@@ -78,7 +78,7 @@ All-in-One helps coordinate a task; it does not replace specialist instructions.
 | Skill | Focus | Guide |
 |---|---|---|
 | Vibe Coding | Software planning, implementation, engineering practices, and secure coding workflows. | <https://github.com/zyvora-z/ZSKill/blob/main/Vibe%20coding/Skill-v1.md> |
-| Web Development | Frontend and backend architecture, implementation, security, testing, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Web%20Development/Skill-v1.md> |
+| Web Development | Frontend and backend architecture, implementation, security, testing, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Web%20Development/Skill-v2.md> |
 | API Development | API contracts, REST and service design, authentication, validation, testing, and operations. | <https://github.com/zyvora-z/ZSKill/blob/main/API%20Development/Skill-v1.md> |
 | Mobile App Development | Android and iOS architecture, implementation, device testing, privacy, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Mobile%20App%20Development/Skill-v1.md> |
 | Database Engineering | Data modeling, schema design, query performance, security, and recovery. | <https://github.com/zyvora-z/ZSKill/blob/main/Database%20Engineering/Skill-v1.md> |
@@ -103,7 +103,7 @@ All-in-One helps coordinate a task; it does not replace specialist instructions.
 
 | Skill | Focus | Guide |
 |---|---|---|
-| UI/UX Design | User research, interaction design, accessible interfaces, prototyping, and design systems. | <https://github.com/zyvora-z/ZSKill/blob/main/UI-UX%20Design/Skill-v1.md> |
+| UI/UX Design | User research, interaction design, accessible interfaces, prototyping, and design systems. | <https://github.com/zyvora-z/ZSKill/blob/main/UI-UX%20Design/Skill-v2.md> |
 | Brand Identity Design | Brand strategy, visual identity systems, messaging, and guidelines. | <https://github.com/zyvora-z/ZSKill/blob/main/Brand%20Identity%20Design/Skill-v1.md> |
 | Game Development | Game concepts, core loops, mechanics, architecture, playtesting, and release. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Development/Skill-v1.md> |
 | Game Art & Asset Design | Game-ready characters, environments, props, pipelines, and optimization. | <https://github.com/zyvora-z/ZSKill/blob/main/Game%20Art%20%26%20Asset%20Design/Skill-v1.md> |
