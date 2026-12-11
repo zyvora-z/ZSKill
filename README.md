@@ -71,6 +71,20 @@ it actually ran them.
 
 All-in-One helps coordinate a task; it does not replace specialist instructions.
 
+## 🆕 Version 2 — 3D Website Creation
+
+Version 2 of the web-focused guides adds workflows for planning and building immersive 3D websites, accessible motion design, responsive 3D scenes, and performance-aware implementation.
+
+- [Web Development Skill v2](Web%20Development/Skill-v2.md) — build and implement 3D websites.
+- [UI/UX Design Skill v2](UI-UX%20Design/Skill-v2.md) — design the user experience and interactions for 3D websites.
+
+Recommended tools and references:
+- [Motion Sites](https://usemotion.dev/) — AI-assisted website creation.
+- [Motion.page](https://motion.page/) — visual animation and interaction workflows for web pages.
+- [Three.js](https://threejs.org/) and [Babylon.js](https://www.babylonjs.com/) — custom interactive 3D web development.
+
+The two Motion tools serve different purposes; check their current features and compatibility before choosing a workflow.
+
 ## 🧩 Skill Directory
 
 ### Core software and engineering
